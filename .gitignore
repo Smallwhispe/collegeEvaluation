@@ -1,0 +1,17 @@
+# 后端构建产物 (Java jpackage dist)
+dist/
+
+# 便携版 Node.js 运行时
+frontend/node/
+
+# Maven 本地仓库缓存
+.m2-repo/
+
+# npm 下载缓存
+.npm-cache/
+
+# Maven 编译产物
+backend/target/
+
+# H2 数据库运行时文件
+backend/data/
