@@ -1,0 +1,717 @@
+0 verbose cli D:\exe\frontend\node\node.exe D:\exe\frontend\node\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.18.0
+3 silly config load:file:D:\exe\frontend\node\node_modules\npm\npmrc
+4 silly config load:file:D:\exe\frontend\.npmrc
+5 silly config load:file:C:\Users\hebgydxdhy\.npmrc
+6 silly config load:file:D:\nodejs\node_global\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\exe\.npm-cache\_logs\2026-05-01T01_46_09_100Z-
+10 verbose logfile D:\exe\.npm-cache\_logs\2026-05-01T01_46_09_100Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile start cleaning logs, removing 1 files
+13 silly idealTree buildDeps
+14 silly logfile done cleaning log files
+15 silly reify moves {}
+16 verbose reify failed optional dependency D:\exe\frontend\node_modules\fsevents
+17 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\fsevents' ]
+18 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\win32-ia32
+19 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\win32-ia32' ]
+20 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\win32-arm64
+21 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\win32-arm64' ]
+22 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\sunos-x64
+23 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\sunos-x64' ]
+24 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\openbsd-x64
+25 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\openbsd-x64' ]
+26 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\netbsd-x64
+27 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\netbsd-x64' ]
+28 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-x64
+29 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-x64' ]
+30 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-s390x
+31 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-s390x' ]
+32 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-riscv64
+33 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-riscv64' ]
+34 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-ppc64
+35 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-ppc64' ]
+36 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-mips64el
+37 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-mips64el' ]
+38 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-loong64
+39 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-loong64' ]
+40 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-ia32
+41 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-ia32' ]
+42 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-arm64
+43 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-arm64' ]
+44 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\linux-arm
+45 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\linux-arm' ]
+46 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\freebsd-x64
+47 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\freebsd-x64' ]
+48 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\freebsd-arm64
+49 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\freebsd-arm64' ]
+50 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\darwin-x64
+51 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\darwin-x64' ]
+52 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\darwin-arm64
+53 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\darwin-arm64' ]
+54 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\android-x64
+55 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\android-x64' ]
+56 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\android-arm64
+57 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\android-arm64' ]
+58 verbose reify failed optional dependency D:\exe\frontend\node_modules\@esbuild\android-arm
+59 silly reify mark deleted [ 'D:\\exe\\frontend\\node_modules\\@esbuild\\android-arm' ]
+60 silly tarball no local data for zrender@https://registry.npmmirror.com/zrender/-/zrender-6.0.0.tgz. Extracting by manifest.
+61 silly tarball no local data for yallist@https://registry.npmmirror.com/yallist/-/yallist-3.1.1.tgz. Extracting by manifest.
+62 silly tarball no local data for yocto-queue@https://registry.npmmirror.com/yocto-queue/-/yocto-queue-0.1.0.tgz. Extracting by manifest.
+63 silly tarball no local data for wrappy@https://registry.npmmirror.com/wrappy/-/wrappy-1.0.2.tgz. Extracting by manifest.
+64 silly tarball no local data for which@https://registry.npmmirror.com/which/-/which-2.0.2.tgz. Extracting by manifest.
+65 silly tarball no local data for word-wrap@https://registry.npmmirror.com/word-wrap/-/word-wrap-1.2.5.tgz. Extracting by manifest.
+66 silly tarball no local data for vite@https://registry.npmmirror.com/vite/-/vite-4.5.14.tgz. Extracting by manifest.
+67 silly tarball no local data for uri-js@https://registry.npmmirror.com/uri-js/-/uri-js-4.4.1.tgz. Extracting by manifest.
+68 silly tarball no local data for update-browserslist-db@https://registry.npmmirror.com/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz. Extracting by manifest.
+69 silly tarball no local data for type-fest@https://registry.npmmirror.com/type-fest/-/type-fest-0.20.2.tgz. Extracting by manifest.
+70 silly tarball no local data for typescript@https://registry.npmmirror.com/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+71 silly tarball no local data for type-check@https://registry.npmmirror.com/type-check/-/type-check-0.4.0.tgz. Extracting by manifest.
+72 silly tarball no local data for ts-api-utils@https://registry.npmmirror.com/ts-api-utils/-/ts-api-utils-1.4.3.tgz. Extracting by manifest.
+73 silly tarball no local data for tslib@https://registry.npmmirror.com/tslib/-/tslib-2.3.0.tgz. Extracting by manifest.
+74 silly tarball no local data for to-regex-range@https://registry.npmmirror.com/to-regex-range/-/to-regex-range-5.0.1.tgz. Extracting by manifest.
+75 silly tarball no local data for supports-color@https://registry.npmmirror.com/supports-color/-/supports-color-7.2.0.tgz. Extracting by manifest.
+76 silly tarball no local data for strip-json-comments@https://registry.npmmirror.com/strip-json-comments/-/strip-json-comments-3.1.1.tgz. Extracting by manifest.
+77 silly tarball no local data for source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+78 silly tarball no local data for text-table@https://registry.npmmirror.com/text-table/-/text-table-0.2.0.tgz. Extracting by manifest.
+79 silly tarball no local data for strip-ansi@https://registry.npmmirror.com/strip-ansi/-/strip-ansi-6.0.1.tgz. Extracting by manifest.
+80 silly tarball no local data for slash@https://registry.npmmirror.com/slash/-/slash-3.0.0.tgz. Extracting by manifest.
+81 silly tarball no local data for size-sensor@https://registry.npmmirror.com/size-sensor/-/size-sensor-1.0.3.tgz. Extracting by manifest.
+82 silly tarball no local data for shebang-regex@https://registry.npmmirror.com/shebang-regex/-/shebang-regex-3.0.0.tgz. Extracting by manifest.
+83 silly tarball no local data for shebang-command@https://registry.npmmirror.com/shebang-command/-/shebang-command-2.0.0.tgz. Extracting by manifest.
+84 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-7.7.4.tgz. Extracting by manifest.
+85 silly tarball no local data for run-parallel@https://registry.npmmirror.com/run-parallel/-/run-parallel-1.2.0.tgz. Extracting by manifest.
+86 silly tarball no local data for rollup@https://registry.npmmirror.com/rollup/-/rollup-3.30.0.tgz. Extracting by manifest.
+87 silly tarball no local data for reusify@https://registry.npmmirror.com/reusify/-/reusify-1.1.0.tgz. Extracting by manifest.
+88 silly tarball no local data for rimraf@https://registry.npmmirror.com/rimraf/-/rimraf-3.0.2.tgz. Extracting by manifest.
+89 silly tarball no local data for scheduler@https://registry.npmmirror.com/scheduler/-/scheduler-0.23.2.tgz. Extracting by manifest.
+90 silly tarball no local data for resolve-from@https://registry.npmmirror.com/resolve-from/-/resolve-from-4.0.0.tgz. Extracting by manifest.
+91 silly tarball no local data for react-refresh@https://registry.npmmirror.com/react-refresh/-/react-refresh-0.17.0.tgz. Extracting by manifest.
+92 silly tarball no local data for react-router@https://registry.npmmirror.com/react-router/-/react-router-6.30.3.tgz. Extracting by manifest.
+93 silly tarball no local data for react-router-dom@https://registry.npmmirror.com/react-router-dom/-/react-router-dom-6.30.3.tgz. Extracting by manifest.
+94 silly tarball no local data for react-dom@https://registry.npmmirror.com/react-dom/-/react-dom-18.3.1.tgz. Extracting by manifest.
+95 silly tarball no local data for react@https://registry.npmmirror.com/react/-/react-18.3.1.tgz. Extracting by manifest.
+96 silly tarball no local data for prelude-ls@https://registry.npmmirror.com/prelude-ls/-/prelude-ls-1.2.1.tgz. Extracting by manifest.
+97 silly tarball no local data for queue-microtask@https://registry.npmmirror.com/queue-microtask/-/queue-microtask-1.2.3.tgz. Extracting by manifest.
+98 silly tarball no local data for punycode@https://registry.npmmirror.com/punycode/-/punycode-2.3.1.tgz. Extracting by manifest.
+99 silly tarball no local data for picomatch@https://registry.npmmirror.com/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+100 silly tarball no local data for postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.12.tgz. Extracting by manifest.
+101 silly tarball no local data for picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+102 silly tarball no local data for path-type@https://registry.npmmirror.com/path-type/-/path-type-4.0.0.tgz. Extracting by manifest.
+103 silly tarball no local data for path-key@https://registry.npmmirror.com/path-key/-/path-key-3.1.1.tgz. Extracting by manifest.
+104 silly tarball no local data for path-is-absolute@https://registry.npmmirror.com/path-is-absolute/-/path-is-absolute-1.0.1.tgz. Extracting by manifest.
+105 silly tarball no local data for path-exists@https://registry.npmmirror.com/path-exists/-/path-exists-4.0.0.tgz. Extracting by manifest.
+106 silly tarball no local data for parent-module@https://registry.npmmirror.com/parent-module/-/parent-module-1.0.1.tgz. Extracting by manifest.
+107 silly tarball no local data for p-limit@https://registry.npmmirror.com/p-limit/-/p-limit-3.1.0.tgz. Extracting by manifest.
+108 silly tarball no local data for p-locate@https://registry.npmmirror.com/p-locate/-/p-locate-5.0.0.tgz. Extracting by manifest.
+109 silly tarball no local data for optionator@https://registry.npmmirror.com/optionator/-/optionator-0.9.4.tgz. Extracting by manifest.
+110 silly tarball no local data for once@https://registry.npmmirror.com/once/-/once-1.4.0.tgz. Extracting by manifest.
+111 silly tarball no local data for node-releases@https://registry.npmmirror.com/node-releases/-/node-releases-2.0.38.tgz. Extracting by manifest.
+112 silly tarball no local data for ms@https://registry.npmmirror.com/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+113 silly tarball no local data for natural-compare@https://registry.npmmirror.com/natural-compare/-/natural-compare-1.4.0.tgz. Extracting by manifest.
+114 silly tarball no local data for nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+115 silly tarball no local data for micromatch@https://registry.npmmirror.com/micromatch/-/micromatch-4.0.8.tgz. Extracting by manifest.
+116 silly tarball no local data for merge2@https://registry.npmmirror.com/merge2/-/merge2-1.4.1.tgz. Extracting by manifest.
+117 silly tarball no local data for lru-cache@https://registry.npmmirror.com/lru-cache/-/lru-cache-5.1.1.tgz. Extracting by manifest.
+118 silly tarball no local data for minimatch@https://registry.npmmirror.com/minimatch/-/minimatch-9.0.3.tgz. Extracting by manifest.
+119 silly tarball no local data for lodash.merge@https://registry.npmmirror.com/lodash.merge/-/lodash.merge-4.6.2.tgz. Extracting by manifest.
+120 silly tarball no local data for locate-path@https://registry.npmmirror.com/locate-path/-/locate-path-6.0.0.tgz. Extracting by manifest.
+121 silly tarball no local data for loose-envify@https://registry.npmmirror.com/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+122 silly tarball no local data for levn@https://registry.npmmirror.com/levn/-/levn-0.4.1.tgz. Extracting by manifest.
+123 silly tarball no local data for keyv@https://registry.npmmirror.com/keyv/-/keyv-4.5.4.tgz. Extracting by manifest.
+124 silly tarball no local data for json5@https://registry.npmmirror.com/json5/-/json5-2.2.3.tgz. Extracting by manifest.
+125 silly tarball no local data for json-stable-stringify-without-jsonify@https://registry.npmmirror.com/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz. Extracting by manifest.
+126 silly tarball no local data for json-schema-traverse@https://registry.npmmirror.com/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz. Extracting by manifest.
+127 silly tarball no local data for json-buffer@https://registry.npmmirror.com/json-buffer/-/json-buffer-3.0.1.tgz. Extracting by manifest.
+128 silly tarball no local data for js-tokens@https://registry.npmmirror.com/js-tokens/-/js-tokens-4.0.0.tgz. Extracting by manifest.
+129 silly tarball no local data for jsesc@https://registry.npmmirror.com/jsesc/-/jsesc-3.1.0.tgz. Extracting by manifest.
+130 silly tarball no local data for isexe@https://registry.npmmirror.com/isexe/-/isexe-2.0.0.tgz. Extracting by manifest.
+131 silly tarball no local data for js-yaml@https://registry.npmmirror.com/js-yaml/-/js-yaml-4.1.1.tgz. Extracting by manifest.
+132 silly tarball no local data for is-path-inside@https://registry.npmmirror.com/is-path-inside/-/is-path-inside-3.0.3.tgz. Extracting by manifest.
+133 silly tarball no local data for is-number@https://registry.npmmirror.com/is-number/-/is-number-7.0.0.tgz. Extracting by manifest.
+134 silly tarball no local data for is-glob@https://registry.npmmirror.com/is-glob/-/is-glob-4.0.3.tgz. Extracting by manifest.
+135 silly tarball no local data for inherits@https://registry.npmmirror.com/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+136 silly tarball no local data for is-extglob@https://registry.npmmirror.com/is-extglob/-/is-extglob-2.1.1.tgz. Extracting by manifest.
+137 silly tarball no local data for inflight@https://registry.npmmirror.com/inflight/-/inflight-1.0.6.tgz. Extracting by manifest.
+138 silly tarball no local data for import-fresh@https://registry.npmmirror.com/import-fresh/-/import-fresh-3.3.1.tgz. Extracting by manifest.
+139 silly tarball no local data for imurmurhash@https://registry.npmmirror.com/imurmurhash/-/imurmurhash-0.1.4.tgz. Extracting by manifest.
+140 silly tarball no local data for ignore@https://registry.npmmirror.com/ignore/-/ignore-5.3.2.tgz. Extracting by manifest.
+141 silly tarball no local data for graphemer@https://registry.npmmirror.com/graphemer/-/graphemer-1.4.0.tgz. Extracting by manifest.
+142 silly tarball no local data for globby@https://registry.npmmirror.com/globby/-/globby-11.1.0.tgz. Extracting by manifest.
+143 silly tarball no local data for has-flag@https://registry.npmmirror.com/has-flag/-/has-flag-4.0.0.tgz. Extracting by manifest.
+144 silly tarball no local data for glob-parent@https://registry.npmmirror.com/glob-parent/-/glob-parent-6.0.2.tgz. Extracting by manifest.
+145 silly tarball no local data for glob@https://registry.npmmirror.com/glob/-/glob-7.2.3.tgz. Extracting by manifest.
+146 silly tarball no local data for globals@https://registry.npmmirror.com/globals/-/globals-13.24.0.tgz. Extracting by manifest.
+147 silly tarball no local data for gensync@https://registry.npmmirror.com/gensync/-/gensync-1.0.0-beta.2.tgz. Extracting by manifest.
+148 silly tarball no local data for flatted@https://registry.npmmirror.com/flatted/-/flatted-3.4.2.tgz. Extracting by manifest.
+149 silly tarball no local data for fs.realpath@https://registry.npmmirror.com/fs.realpath/-/fs.realpath-1.0.0.tgz. Extracting by manifest.
+150 silly tarball no local data for flat-cache@https://registry.npmmirror.com/flat-cache/-/flat-cache-3.2.0.tgz. Extracting by manifest.
+151 silly tarball no local data for find-up@https://registry.npmmirror.com/find-up/-/find-up-5.0.0.tgz. Extracting by manifest.
+152 silly tarball no local data for file-entry-cache@https://registry.npmmirror.com/file-entry-cache/-/file-entry-cache-6.0.1.tgz. Extracting by manifest.
+153 silly tarball no local data for fill-range@https://registry.npmmirror.com/fill-range/-/fill-range-7.1.1.tgz. Extracting by manifest.
+154 silly tarball no local data for fastq@https://registry.npmmirror.com/fastq/-/fastq-1.20.1.tgz. Extracting by manifest.
+155 silly tarball no local data for fast-json-stable-stringify@https://registry.npmmirror.com/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz. Extracting by manifest.
+156 silly tarball no local data for fast-levenshtein@https://registry.npmmirror.com/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz. Extracting by manifest.
+157 silly tarball no local data for fast-deep-equal@https://registry.npmmirror.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz. Extracting by manifest.
+158 silly tarball no local data for fast-glob@https://registry.npmmirror.com/fast-glob/-/fast-glob-3.3.3.tgz. Extracting by manifest.
+159 silly tarball no local data for esutils@https://registry.npmmirror.com/esutils/-/esutils-2.0.3.tgz. Extracting by manifest.
+160 silly tarball no local data for esrecurse@https://registry.npmmirror.com/esrecurse/-/esrecurse-4.3.0.tgz. Extracting by manifest.
+161 silly tarball no local data for esquery@https://registry.npmmirror.com/esquery/-/esquery-1.7.0.tgz. Extracting by manifest.
+162 silly tarball no local data for estraverse@https://registry.npmmirror.com/estraverse/-/estraverse-5.3.0.tgz. Extracting by manifest.
+163 silly tarball no local data for eslint-scope@https://registry.npmmirror.com/eslint-scope/-/eslint-scope-7.2.2.tgz. Extracting by manifest.
+164 silly tarball no local data for eslint-visitor-keys@https://registry.npmmirror.com/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz. Extracting by manifest.
+165 silly tarball no local data for espree@https://registry.npmmirror.com/espree/-/espree-9.6.1.tgz. Extracting by manifest.
+166 silly tarball no local data for eslint-plugin-react-refresh@https://registry.npmmirror.com/eslint-plugin-react-refresh/-/eslint-plugin-react-refresh-0.4.26.tgz. Extracting by manifest.
+167 silly tarball no local data for eslint@https://registry.npmmirror.com/eslint/-/eslint-8.57.1.tgz. Extracting by manifest.
+168 silly tarball no local data for escape-string-regexp@https://registry.npmmirror.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz. Extracting by manifest.
+169 silly tarball no local data for eslint-plugin-react-hooks@https://registry.npmmirror.com/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-4.6.2.tgz. Extracting by manifest.
+170 silly tarball no local data for escalade@https://registry.npmmirror.com/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+171 silly tarball no local data for esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.18.20.tgz. Extracting by manifest.
+172 silly tarball no local data for echarts@https://registry.npmmirror.com/echarts/-/echarts-6.0.0.tgz. Extracting by manifest.
+173 silly tarball no local data for electron-to-chromium@https://registry.npmmirror.com/electron-to-chromium/-/electron-to-chromium-1.5.345.tgz. Extracting by manifest.
+174 silly tarball no local data for echarts-for-react@https://registry.npmmirror.com/echarts-for-react/-/echarts-for-react-3.0.6.tgz. Extracting by manifest.
+175 silly tarball no local data for doctrine@https://registry.npmmirror.com/doctrine/-/doctrine-3.0.0.tgz. Extracting by manifest.
+176 silly tarball no local data for dir-glob@https://registry.npmmirror.com/dir-glob/-/dir-glob-3.0.1.tgz. Extracting by manifest.
+177 silly tarball no local data for deep-is@https://registry.npmmirror.com/deep-is/-/deep-is-0.1.4.tgz. Extracting by manifest.
+178 silly tarball no local data for csstype@https://registry.npmmirror.com/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+179 silly tarball no local data for debug@https://registry.npmmirror.com/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+180 silly tarball no local data for cross-spawn@https://registry.npmmirror.com/cross-spawn/-/cross-spawn-7.0.6.tgz. Extracting by manifest.
+181 silly tarball no local data for color-name@https://registry.npmmirror.com/color-name/-/color-name-1.1.4.tgz. Extracting by manifest.
+182 silly tarball no local data for convert-source-map@https://registry.npmmirror.com/convert-source-map/-/convert-source-map-2.0.0.tgz. Extracting by manifest.
+183 silly tarball no local data for concat-map@https://registry.npmmirror.com/concat-map/-/concat-map-0.0.1.tgz. Extracting by manifest.
+184 silly tarball no local data for color-convert@https://registry.npmmirror.com/color-convert/-/color-convert-2.0.1.tgz. Extracting by manifest.
+185 silly tarball no local data for chalk@https://registry.npmmirror.com/chalk/-/chalk-4.1.2.tgz. Extracting by manifest.
+186 silly tarball no local data for caniuse-lite@https://registry.npmmirror.com/caniuse-lite/-/caniuse-lite-1.0.30001791.tgz. Extracting by manifest.
+187 silly tarball no local data for callsites@https://registry.npmmirror.com/callsites/-/callsites-3.1.0.tgz. Extracting by manifest.
+188 silly tarball no local data for braces@https://registry.npmmirror.com/braces/-/braces-3.0.3.tgz. Extracting by manifest.
+189 silly tarball no local data for browserslist@https://registry.npmmirror.com/browserslist/-/browserslist-4.28.2.tgz. Extracting by manifest.
+190 silly tarball no local data for brace-expansion@https://registry.npmmirror.com/brace-expansion/-/brace-expansion-2.1.0.tgz. Extracting by manifest.
+191 silly tarball no local data for baseline-browser-mapping@https://registry.npmmirror.com/baseline-browser-mapping/-/baseline-browser-mapping-2.10.24.tgz. Extracting by manifest.
+192 silly tarball no local data for ansi-styles@https://registry.npmmirror.com/ansi-styles/-/ansi-styles-4.3.0.tgz. Extracting by manifest.
+193 silly tarball no local data for array-union@https://registry.npmmirror.com/array-union/-/array-union-2.1.0.tgz. Extracting by manifest.
+194 silly tarball no local data for balanced-match@https://registry.npmmirror.com/balanced-match/-/balanced-match-1.0.2.tgz. Extracting by manifest.
+195 silly tarball no local data for argparse@https://registry.npmmirror.com/argparse/-/argparse-2.0.1.tgz. Extracting by manifest.
+196 silly tarball no local data for ansi-regex@https://registry.npmmirror.com/ansi-regex/-/ansi-regex-5.0.1.tgz. Extracting by manifest.
+197 silly tarball no local data for ajv@https://registry.npmmirror.com/ajv/-/ajv-6.15.0.tgz. Extracting by manifest.
+198 silly tarball no local data for acorn-jsx@https://registry.npmmirror.com/acorn-jsx/-/acorn-jsx-5.3.2.tgz. Extracting by manifest.
+199 silly tarball no local data for @vitejs/plugin-react@https://registry.npmmirror.com/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz. Extracting by manifest.
+200 silly tarball no local data for acorn@https://registry.npmmirror.com/acorn/-/acorn-8.16.0.tgz. Extracting by manifest.
+201 silly tarball no local data for @typescript-eslint/visitor-keys@https://registry.npmmirror.com/@typescript-eslint/visitor-keys/-/visitor-keys-6.21.0.tgz. Extracting by manifest.
+202 silly tarball no local data for @ungap/structured-clone@https://registry.npmmirror.com/@ungap/structured-clone/-/structured-clone-1.3.0.tgz. Extracting by manifest.
+203 silly tarball no local data for @typescript-eslint/types@https://registry.npmmirror.com/@typescript-eslint/types/-/types-6.21.0.tgz. Extracting by manifest.
+204 silly tarball no local data for @typescript-eslint/utils@https://registry.npmmirror.com/@typescript-eslint/utils/-/utils-6.21.0.tgz. Extracting by manifest.
+205 silly tarball no local data for @typescript-eslint/typescript-estree@https://registry.npmmirror.com/@typescript-eslint/typescript-estree/-/typescript-estree-6.21.0.tgz. Extracting by manifest.
+206 silly tarball no local data for @typescript-eslint/type-utils@https://registry.npmmirror.com/@typescript-eslint/type-utils/-/type-utils-6.21.0.tgz. Extracting by manifest.
+207 silly tarball no local data for @typescript-eslint/scope-manager@https://registry.npmmirror.com/@typescript-eslint/scope-manager/-/scope-manager-6.21.0.tgz. Extracting by manifest.
+208 silly tarball no local data for @types/semver@https://registry.npmmirror.com/@types/semver/-/semver-7.7.1.tgz. Extracting by manifest.
+209 silly tarball no local data for @typescript-eslint/eslint-plugin@https://registry.npmmirror.com/@typescript-eslint/eslint-plugin/-/eslint-plugin-6.21.0.tgz. Extracting by manifest.
+210 silly tarball no local data for @types/react-dom@https://registry.npmmirror.com/@types/react-dom/-/react-dom-18.3.7.tgz. Extracting by manifest.
+211 silly tarball no local data for @typescript-eslint/parser@https://registry.npmmirror.com/@typescript-eslint/parser/-/parser-6.21.0.tgz. Extracting by manifest.
+212 silly tarball no local data for @types/react@https://registry.npmmirror.com/@types/react/-/react-18.3.28.tgz. Extracting by manifest.
+213 silly tarball no local data for @types/prop-types@https://registry.npmmirror.com/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+214 silly tarball no local data for @types/json-schema@https://registry.npmmirror.com/@types/json-schema/-/json-schema-7.0.15.tgz. Extracting by manifest.
+215 silly tarball no local data for @types/babel__traverse@https://registry.npmmirror.com/@types/babel__traverse/-/babel__traverse-7.28.0.tgz. Extracting by manifest.
+216 silly tarball no local data for @types/babel__template@https://registry.npmmirror.com/@types/babel__template/-/babel__template-7.4.4.tgz. Extracting by manifest.
+217 silly tarball no local data for @types/babel__generator@https://registry.npmmirror.com/@types/babel__generator/-/babel__generator-7.27.0.tgz. Extracting by manifest.
+218 silly tarball no local data for @rolldown/pluginutils@https://registry.npmmirror.com/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz. Extracting by manifest.
+219 silly tarball no local data for @types/babel__core@https://registry.npmmirror.com/@types/babel__core/-/babel__core-7.20.5.tgz. Extracting by manifest.
+220 silly tarball no local data for @remix-run/router@https://registry.npmmirror.com/@remix-run/router/-/router-1.23.2.tgz. Extracting by manifest.
+221 silly tarball no local data for @nodelib/fs.walk@https://registry.npmmirror.com/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz. Extracting by manifest.
+222 silly tarball no local data for @nodelib/fs.stat@https://registry.npmmirror.com/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz. Extracting by manifest.
+223 silly tarball no local data for @nodelib/fs.scandir@https://registry.npmmirror.com/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz. Extracting by manifest.
+224 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmmirror.com/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz. Extracting by manifest.
+225 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmmirror.com/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+226 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmmirror.com/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+227 silly tarball no local data for @jridgewell/gen-mapping@https://registry.npmmirror.com/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz. Extracting by manifest.
+228 silly tarball no local data for @humanwhocodes/object-schema@https://registry.npmmirror.com/@humanwhocodes/object-schema/-/object-schema-2.0.3.tgz. Extracting by manifest.
+229 silly tarball no local data for @jridgewell/remapping@https://registry.npmmirror.com/@jridgewell/remapping/-/remapping-2.3.5.tgz. Extracting by manifest.
+230 silly tarball no local data for @humanwhocodes/module-importer@https://registry.npmmirror.com/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz. Extracting by manifest.
+231 silly tarball no local data for @humanwhocodes/config-array@https://registry.npmmirror.com/@humanwhocodes/config-array/-/config-array-0.13.0.tgz. Extracting by manifest.
+232 silly tarball no local data for @eslint/js@https://registry.npmmirror.com/@eslint/js/-/js-8.57.1.tgz. Extracting by manifest.
+233 silly tarball no local data for @eslint-community/regexpp@https://registry.npmmirror.com/@eslint-community/regexpp/-/regexpp-4.12.2.tgz. Extracting by manifest.
+234 silly tarball no local data for @eslint/eslintrc@https://registry.npmmirror.com/@eslint/eslintrc/-/eslintrc-2.1.4.tgz. Extracting by manifest.
+235 silly tarball no local data for @eslint-community/eslint-utils@https://registry.npmmirror.com/@eslint-community/eslint-utils/-/eslint-utils-4.9.1.tgz. Extracting by manifest.
+236 silly tarball no local data for @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.18.20.tgz. Extracting by manifest.
+237 silly tarball no local data for @babel/types@https://registry.npmmirror.com/@babel/types/-/types-7.29.0.tgz. Extracting by manifest.
+238 silly tarball no local data for @babel/template@https://registry.npmmirror.com/@babel/template/-/template-7.28.6.tgz. Extracting by manifest.
+239 silly tarball no local data for @babel/plugin-transform-react-jsx-source@https://registry.npmmirror.com/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.27.1.tgz. Extracting by manifest.
+240 silly tarball no local data for @babel/traverse@https://registry.npmmirror.com/@babel/traverse/-/traverse-7.29.0.tgz. Extracting by manifest.
+241 silly tarball no local data for @babel/plugin-transform-react-jsx-self@https://registry.npmmirror.com/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.27.1.tgz. Extracting by manifest.
+242 silly tarball no local data for @babel/parser@https://registry.npmmirror.com/@babel/parser/-/parser-7.29.2.tgz. Extracting by manifest.
+243 silly tarball no local data for @babel/helpers@https://registry.npmmirror.com/@babel/helpers/-/helpers-7.29.2.tgz. Extracting by manifest.
+244 silly tarball no local data for @babel/helper-validator-option@https://registry.npmmirror.com/@babel/helper-validator-option/-/helper-validator-option-7.27.1.tgz. Extracting by manifest.
+245 silly tarball no local data for @babel/helper-validator-identifier@https://registry.npmmirror.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+246 silly tarball no local data for @babel/helper-string-parser@https://registry.npmmirror.com/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+247 silly tarball no local data for @babel/helper-module-transforms@https://registry.npmmirror.com/@babel/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz. Extracting by manifest.
+248 silly tarball no local data for @babel/helper-plugin-utils@https://registry.npmmirror.com/@babel/helper-plugin-utils/-/helper-plugin-utils-7.28.6.tgz. Extracting by manifest.
+249 silly tarball no local data for @babel/helper-module-imports@https://registry.npmmirror.com/@babel/helper-module-imports/-/helper-module-imports-7.28.6.tgz. Extracting by manifest.
+250 silly tarball no local data for @babel/helper-globals@https://registry.npmmirror.com/@babel/helper-globals/-/helper-globals-7.28.0.tgz. Extracting by manifest.
+251 silly tarball no local data for @babel/helper-compilation-targets@https://registry.npmmirror.com/@babel/helper-compilation-targets/-/helper-compilation-targets-7.28.6.tgz. Extracting by manifest.
+252 silly tarball no local data for @babel/generator@https://registry.npmmirror.com/@babel/generator/-/generator-7.29.1.tgz. Extracting by manifest.
+253 silly tarball no local data for @babel/core@https://registry.npmmirror.com/@babel/core/-/core-7.29.0.tgz. Extracting by manifest.
+254 silly tarball no local data for @babel/compat-data@https://registry.npmmirror.com/@babel/compat-data/-/compat-data-7.29.0.tgz. Extracting by manifest.
+255 silly tarball no local data for @babel/code-frame@https://registry.npmmirror.com/@babel/code-frame/-/code-frame-7.29.0.tgz. Extracting by manifest.
+256 silly tarball no local data for glob-parent@https://registry.npmmirror.com/glob-parent/-/glob-parent-5.1.2.tgz. Extracting by manifest.
+257 silly tarball no local data for minimatch@https://registry.npmmirror.com/minimatch/-/minimatch-3.1.5.tgz. Extracting by manifest.
+258 silly tarball no local data for brace-expansion@https://registry.npmmirror.com/brace-expansion/-/brace-expansion-1.1.14.tgz. Extracting by manifest.
+259 silly tarball no local data for minimatch@https://registry.npmmirror.com/minimatch/-/minimatch-3.1.5.tgz. Extracting by manifest.
+260 silly tarball no local data for minimatch@https://registry.npmmirror.com/minimatch/-/minimatch-3.1.5.tgz. Extracting by manifest.
+261 silly tarball no local data for brace-expansion@https://registry.npmmirror.com/brace-expansion/-/brace-expansion-1.1.14.tgz. Extracting by manifest.
+262 silly tarball no local data for brace-expansion@https://registry.npmmirror.com/brace-expansion/-/brace-expansion-1.1.14.tgz. Extracting by manifest.
+263 silly tarball no local data for minimatch@https://registry.npmmirror.com/minimatch/-/minimatch-3.1.5.tgz. Extracting by manifest.
+264 silly tarball no local data for brace-expansion@https://registry.npmmirror.com/brace-expansion/-/brace-expansion-1.1.14.tgz. Extracting by manifest.
+265 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-6.3.1.tgz. Extracting by manifest.
+266 silly tarball no local data for semver@https://registry.npmmirror.com/semver/-/semver-6.3.1.tgz. Extracting by manifest.
+267 http fetch GET 200 https://cdn.npmmirror.com/packages/yallist/3.1.1/yallist-3.1.1.tgz 500ms (cache miss)
+268 http fetch GET 200 https://cdn.npmmirror.com/packages/to-regex-range/5.0.1/to-regex-range-5.0.1.tgz 496ms (cache miss)
+269 http fetch GET 200 https://cdn.npmmirror.com/packages/yocto-queue/0.1.0/yocto-queue-0.1.0.tgz 500ms (cache miss)
+270 http fetch GET 200 https://cdn.npmmirror.com/packages/type-check/0.4.0/type-check-0.4.0.tgz 501ms (cache miss)
+271 http fetch GET 200 https://cdn.npmmirror.com/packages/word-wrap/1.2.5/word-wrap-1.2.5.tgz 519ms (cache miss)
+272 http fetch GET 200 https://cdn.npmmirror.com/packages/wrappy/1.0.2/wrappy-1.0.2.tgz 532ms (cache miss)
+273 http fetch GET 200 https://cdn.npmmirror.com/packages/update-browserslist-db/1.2.3/update-browserslist-db-1.2.3.tgz 531ms (cache miss)
+274 http fetch GET 200 https://cdn.npmmirror.com/packages/strip-ansi/6.0.1/strip-ansi-6.0.1.tgz 535ms (cache miss)
+275 http fetch GET 200 https://cdn.npmmirror.com/packages/which/2.0.2/which-2.0.2.tgz 539ms (cache miss)
+276 http fetch GET 200 https://cdn.npmmirror.com/packages/supports-color/7.2.0/supports-color-7.2.0.tgz 538ms (cache miss)
+277 http fetch GET 200 https://cdn.npmmirror.com/packages/tslib/2.3.0/tslib-2.3.0.tgz 550ms (cache miss)
+278 http fetch GET 200 https://cdn.npmmirror.com/packages/strip-json-comments/3.1.1/strip-json-comments-3.1.1.tgz 555ms (cache miss)
+279 http fetch GET 200 https://cdn.npmmirror.com/packages/type-fest/0.20.2/type-fest-0.20.2.tgz 569ms (cache miss)
+280 http fetch GET 200 https://cdn.npmmirror.com/packages/reusify/1.1.0/reusify-1.1.0.tgz 584ms (cache miss)
+281 http fetch GET 200 https://cdn.npmmirror.com/packages/slash/3.0.0/slash-3.0.0.tgz 608ms (cache miss)
+282 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map-js/1.2.1/source-map-js-1.2.1.tgz 610ms (cache miss)
+283 http fetch GET 200 https://cdn.npmmirror.com/packages/size-sensor/1.0.3/size-sensor-1.0.3.tgz 609ms (cache miss)
+284 http fetch GET 200 https://cdn.npmmirror.com/packages/text-table/0.2.0/text-table-0.2.0.tgz 621ms (cache miss)
+285 http fetch GET 200 https://cdn.npmmirror.com/packages/react-refresh/0.17.0/react-refresh-0.17.0.tgz 640ms (cache miss)
+286 http fetch GET 200 https://cdn.npmmirror.com/packages/shebang-command/2.0.0/shebang-command-2.0.0.tgz 659ms (cache miss)
+287 http fetch GET 200 https://cdn.npmmirror.com/packages/shebang-regex/3.0.0/shebang-regex-3.0.0.tgz 662ms (cache miss)
+288 http fetch GET 200 https://cdn.npmmirror.com/packages/run-parallel/1.2.0/run-parallel-1.2.0.tgz 661ms (cache miss)
+289 http fetch GET 200 https://cdn.npmmirror.com/packages/react/18.3.1/react-18.3.1.tgz 673ms (cache miss)
+290 http fetch GET 200 https://cdn.npmmirror.com/packages/ts-api-utils/1.4.3/ts-api-utils-1.4.3.tgz 683ms (cache miss)
+291 http fetch GET 200 https://cdn.npmmirror.com/packages/punycode/2.3.1/punycode-2.3.1.tgz 674ms (cache miss)
+292 http fetch GET 200 https://cdn.npmmirror.com/packages/prelude-ls/1.2.1/prelude-ls-1.2.1.tgz 675ms (cache miss)
+293 http fetch GET 200 https://cdn.npmmirror.com/packages/rimraf/3.0.2/rimraf-3.0.2.tgz 687ms (cache miss)
+294 warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+295 http fetch GET 200 https://cdn.npmmirror.com/packages/resolve-from/4.0.0/resolve-from-4.0.0.tgz 713ms (cache miss)
+296 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/7.7.4/semver-7.7.4.tgz 727ms (cache miss)
+297 http fetch GET 200 https://cdn.npmmirror.com/packages/scheduler/0.23.2/scheduler-0.23.2.tgz 735ms (cache miss)
+298 http fetch GET 200 https://cdn.npmmirror.com/packages/uri-js/4.4.1/uri-js-4.4.1.tgz 750ms (cache miss)
+299 http fetch GET 200 https://cdn.npmmirror.com/packages/path-key/3.1.1/path-key-3.1.1.tgz 743ms (cache miss)
+300 http fetch GET 200 https://cdn.npmmirror.com/packages/path-is-absolute/1.0.1/path-is-absolute-1.0.1.tgz 782ms (cache miss)
+301 http fetch GET 200 https://cdn.npmmirror.com/packages/p-limit/3.1.0/p-limit-3.1.0.tgz 780ms (cache miss)
+302 http fetch GET 200 https://cdn.npmmirror.com/packages/parent-module/1.0.1/parent-module-1.0.1.tgz 781ms (cache miss)
+303 http fetch GET 200 https://cdn.npmmirror.com/packages/queue-microtask/1.2.3/queue-microtask-1.2.3.tgz 786ms (cache miss)
+304 http fetch GET 200 https://cdn.npmmirror.com/packages/path-type/4.0.0/path-type-4.0.0.tgz 785ms (cache miss)
+305 http fetch GET 200 https://cdn.npmmirror.com/packages/react-router/6.30.3/react-router-6.30.3.tgz 808ms (cache miss)
+306 http fetch GET 200 https://cdn.npmmirror.com/packages/p-locate/5.0.0/p-locate-5.0.0.tgz 812ms (cache miss)
+307 http fetch GET 200 https://cdn.npmmirror.com/packages/optionator/0.9.4/optionator-0.9.4.tgz 812ms (cache miss)
+308 http fetch GET 200 https://cdn.npmmirror.com/packages/rollup/3.30.0/rollup-3.30.0.tgz 824ms (cache miss)
+309 http fetch GET 200 https://cdn.npmmirror.com/packages/once/1.4.0/once-1.4.0.tgz 820ms (cache miss)
+310 http fetch GET 200 https://cdn.npmmirror.com/packages/natural-compare/1.4.0/natural-compare-1.4.0.tgz 819ms (cache miss)
+311 http fetch GET 200 https://cdn.npmmirror.com/packages/picomatch/2.3.2/picomatch-2.3.2.tgz 843ms (cache miss)
+312 http fetch GET 200 https://cdn.npmmirror.com/packages/picocolors/1.1.1/picocolors-1.1.1.tgz 846ms (cache miss)
+313 http fetch GET 200 https://cdn.npmmirror.com/packages/micromatch/4.0.8/micromatch-4.0.8.tgz 840ms (cache miss)
+314 http fetch GET 200 https://cdn.npmmirror.com/packages/ms/2.1.3/ms-2.1.3.tgz 842ms (cache miss)
+315 http fetch GET 200 https://cdn.npmmirror.com/packages/locate-path/6.0.0/locate-path-6.0.0.tgz 840ms (cache miss)
+316 http fetch GET 200 https://cdn.npmmirror.com/packages/lru-cache/5.1.1/lru-cache-5.1.1.tgz 845ms (cache miss)
+317 http fetch GET 200 https://cdn.npmmirror.com/packages/nanoid/3.3.11/nanoid-3.3.11.tgz 848ms (cache miss)
+318 http fetch GET 200 https://cdn.npmmirror.com/packages/postcss/8.5.12/postcss-8.5.12.tgz 866ms (cache miss)
+319 http fetch GET 200 https://cdn.npmmirror.com/packages/react-dom/18.3.1/react-dom-18.3.1.tgz 882ms (cache miss)
+320 http fetch GET 200 https://cdn.npmmirror.com/packages/path-exists/4.0.0/path-exists-4.0.0.tgz 884ms (cache miss)
+321 http fetch GET 200 https://cdn.npmmirror.com/packages/merge2/1.4.1/merge2-1.4.1.tgz 878ms (cache miss)
+322 http fetch GET 200 https://cdn.npmmirror.com/packages/lodash.merge/4.6.2/lodash.merge-4.6.2.tgz 878ms (cache miss)
+323 http fetch GET 200 https://cdn.npmmirror.com/packages/react-router-dom/6.30.3/react-router-dom-6.30.3.tgz 896ms (cache miss)
+324 http fetch GET 200 https://cdn.npmmirror.com/packages/keyv/4.5.4/keyv-4.5.4.tgz 929ms (cache miss)
+325 http fetch GET 200 https://cdn.npmmirror.com/packages/json-schema-traverse/0.4.1/json-schema-traverse-0.4.1.tgz 927ms (cache miss)
+326 http fetch GET 200 https://cdn.npmmirror.com/packages/loose-envify/1.4.0/loose-envify-1.4.0.tgz 930ms (cache miss)
+327 http fetch GET 200 https://cdn.npmmirror.com/packages/levn/0.4.1/levn-0.4.1.tgz 933ms (cache miss)
+328 http fetch GET 200 https://cdn.npmmirror.com/packages/node-releases/2.0.38/node-releases-2.0.38.tgz 938ms (cache miss)
+329 http fetch GET 200 https://cdn.npmmirror.com/packages/js-tokens/4.0.0/js-tokens-4.0.0.tgz 937ms (cache miss)
+330 http fetch GET 200 https://cdn.npmmirror.com/packages/isexe/2.0.0/isexe-2.0.0.tgz 938ms (cache miss)
+331 http fetch GET 200 https://cdn.npmmirror.com/packages/jsesc/3.1.0/jsesc-3.1.0.tgz 944ms (cache miss)
+332 http fetch GET 200 https://cdn.npmmirror.com/packages/json-stable-stringify-without-jsonify/1.0.1/json-stable-stringify-without-jsonify-1.0.1.tgz 946ms (cache miss)
+333 http fetch GET 200 https://cdn.npmmirror.com/packages/json-buffer/3.0.1/json-buffer-3.0.1.tgz 951ms (cache miss)
+334 http fetch GET 200 https://cdn.npmmirror.com/packages/json5/2.2.3/json5-2.2.3.tgz 952ms (cache miss)
+335 http fetch GET 200 https://cdn.npmmirror.com/packages/is-number/7.0.0/is-number-7.0.0.tgz 979ms (cache miss)
+336 http fetch GET 200 https://cdn.npmmirror.com/packages/js-yaml/4.1.1/js-yaml-4.1.1.tgz 995ms (cache miss)
+337 http fetch GET 200 https://cdn.npmmirror.com/packages/import-fresh/3.3.1/import-fresh-3.3.1.tgz 996ms (cache miss)
+338 http fetch GET 200 https://cdn.npmmirror.com/packages/inherits/2.0.4/inherits-2.0.4.tgz 1002ms (cache miss)
+339 http fetch GET 200 https://cdn.npmmirror.com/packages/inflight/1.0.6/inflight-1.0.6.tgz 1005ms (cache miss)
+340 warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+341 http fetch GET 200 https://cdn.npmmirror.com/packages/is-extglob/2.1.1/is-extglob-2.1.1.tgz 1021ms (cache miss)
+342 http fetch GET 200 https://cdn.npmmirror.com/packages/is-glob/4.0.3/is-glob-4.0.3.tgz 1023ms (cache miss)
+343 http fetch GET 200 https://cdn.npmmirror.com/packages/has-flag/4.0.0/has-flag-4.0.0.tgz 1020ms (cache miss)
+344 http fetch GET 200 https://cdn.npmmirror.com/packages/ignore/5.3.2/ignore-5.3.2.tgz 1029ms (cache miss)
+345 http fetch GET 200 https://cdn.npmmirror.com/packages/imurmurhash/0.1.4/imurmurhash-0.1.4.tgz 1033ms (cache miss)
+346 http fetch GET 200 https://cdn.npmmirror.com/packages/minimatch/9.0.3/minimatch-9.0.3.tgz 1056ms (cache miss)
+347 http fetch GET 200 https://cdn.npmmirror.com/packages/glob-parent/6.0.2/glob-parent-6.0.2.tgz 1046ms (cache miss)
+348 http fetch GET 200 https://cdn.npmmirror.com/packages/gensync/1.0.0-beta.2/gensync-1.0.0-beta.2.tgz 1064ms (cache miss)
+349 http fetch GET 200 https://cdn.npmmirror.com/packages/glob/7.2.3/glob-7.2.3.tgz 1067ms (cache miss)
+350 warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+351 http fetch GET 200 https://cdn.npmmirror.com/packages/is-path-inside/3.0.3/is-path-inside-3.0.3.tgz 1108ms (cache miss)
+352 http fetch GET 200 https://cdn.npmmirror.com/packages/find-up/5.0.0/find-up-5.0.0.tgz 1104ms (cache miss)
+353 http fetch GET 200 https://cdn.npmmirror.com/packages/fs.realpath/1.0.0/fs.realpath-1.0.0.tgz 1104ms (cache miss)
+354 http fetch GET 200 https://cdn.npmmirror.com/packages/flatted/3.4.2/flatted-3.4.2.tgz 1131ms (cache miss)
+355 http fetch GET 200 https://cdn.npmmirror.com/packages/graphemer/1.4.0/graphemer-1.4.0.tgz 1142ms (cache miss)
+356 http fetch GET 200 https://cdn.npmmirror.com/packages/fill-range/7.1.1/fill-range-7.1.1.tgz 1139ms (cache miss)
+357 http fetch GET 200 https://cdn.npmmirror.com/packages/fastq/1.20.1/fastq-1.20.1.tgz 1138ms (cache miss)
+358 http fetch GET 200 https://cdn.npmmirror.com/packages/fast-levenshtein/2.0.6/fast-levenshtein-2.0.6.tgz 1139ms (cache miss)
+359 http fetch GET 200 https://cdn.npmmirror.com/packages/flat-cache/3.2.0/flat-cache-3.2.0.tgz 1143ms (cache miss)
+360 http fetch GET 200 https://cdn.npmmirror.com/packages/vite/4.5.14/vite-4.5.14.tgz 1178ms (cache miss)
+361 http fetch GET 200 https://cdn.npmmirror.com/packages/fast-deep-equal/3.1.3/fast-deep-equal-3.1.3.tgz 1157ms (cache miss)
+362 http fetch GET 200 https://cdn.npmmirror.com/packages/esrecurse/4.3.0/esrecurse-4.3.0.tgz 1158ms (cache miss)
+363 http fetch GET 200 https://cdn.npmmirror.com/packages/file-entry-cache/6.0.1/file-entry-cache-6.0.1.tgz 1165ms (cache miss)
+364 http fetch GET 200 https://cdn.npmmirror.com/packages/globby/11.1.0/globby-11.1.0.tgz 1171ms (cache miss)
+365 http fetch GET 200 https://cdn.npmmirror.com/packages/fast-json-stable-stringify/2.1.0/fast-json-stable-stringify-2.1.0.tgz 1168ms (cache miss)
+366 http fetch GET 200 https://cdn.npmmirror.com/packages/esutils/2.0.3/esutils-2.0.3.tgz 1167ms (cache miss)
+367 http fetch GET 200 https://cdn.npmmirror.com/packages/globals/13.24.0/globals-13.24.0.tgz 1182ms (cache miss)
+368 http fetch GET 200 https://cdn.npmmirror.com/packages/estraverse/5.3.0/estraverse-5.3.0.tgz 1195ms (cache miss)
+369 http fetch GET 200 https://cdn.npmmirror.com/packages/zrender/6.0.0/zrender-6.0.0.tgz 1239ms (cache miss)
+370 http fetch GET 200 https://cdn.npmmirror.com/packages/eslint-visitor-keys/3.4.3/eslint-visitor-keys-3.4.3.tgz 1215ms (cache miss)
+371 http fetch GET 200 https://cdn.npmmirror.com/packages/fast-glob/3.3.3/fast-glob-3.3.3.tgz 1221ms (cache miss)
+372 http fetch GET 200 https://cdn.npmmirror.com/packages/escalade/3.2.0/escalade-3.2.0.tgz 1216ms (cache miss)
+373 http fetch GET 200 https://cdn.npmmirror.com/packages/escape-string-regexp/4.0.0/escape-string-regexp-4.0.0.tgz 1240ms (cache miss)
+374 http fetch GET 200 https://cdn.npmmirror.com/packages/electron-to-chromium/1.5.345/electron-to-chromium-1.5.345.tgz 1243ms (cache miss)
+375 http fetch GET 200 https://cdn.npmmirror.com/packages/eslint-scope/7.2.2/eslint-scope-7.2.2.tgz 1254ms (cache miss)
+376 http fetch GET 200 https://cdn.npmmirror.com/packages/deep-is/0.1.4/deep-is-0.1.4.tgz 1305ms (cache miss)
+377 http fetch GET 200 https://cdn.npmmirror.com/packages/dir-glob/3.0.1/dir-glob-3.0.1.tgz 1312ms (cache miss)
+378 http fetch GET 200 https://cdn.npmmirror.com/packages/eslint-plugin-react-hooks/4.6.2/eslint-plugin-react-hooks-4.6.2.tgz 1315ms (cache miss)
+379 http fetch GET 200 https://cdn.npmmirror.com/packages/esbuild/0.18.20/esbuild-0.18.20.tgz 1315ms (cache miss)
+380 http fetch GET 200 https://cdn.npmmirror.com/packages/espree/9.6.1/espree-9.6.1.tgz 1321ms (cache miss)
+381 http fetch GET 200 https://cdn.npmmirror.com/packages/doctrine/3.0.0/doctrine-3.0.0.tgz 1322ms (cache miss)
+382 http fetch GET 200 https://cdn.npmmirror.com/packages/convert-source-map/2.0.0/convert-source-map-2.0.0.tgz 1339ms (cache miss)
+383 http fetch GET 200 https://cdn.npmmirror.com/packages/color-name/1.1.4/color-name-1.1.4.tgz 1341ms (cache miss)
+384 http fetch GET 200 https://cdn.npmmirror.com/packages/concat-map/0.0.1/concat-map-0.0.1.tgz 1340ms (cache miss)
+385 http fetch GET 200 https://cdn.npmmirror.com/packages/debug/4.4.3/debug-4.4.3.tgz 1353ms (cache miss)
+386 http fetch GET 200 https://cdn.npmmirror.com/packages/chalk/4.1.2/chalk-4.1.2.tgz 1355ms (cache miss)
+387 http fetch GET 200 https://cdn.npmmirror.com/packages/callsites/3.1.0/callsites-3.1.0.tgz 1359ms (cache miss)
+388 http fetch GET 200 https://cdn.npmmirror.com/packages/eslint-plugin-react-refresh/0.4.26/eslint-plugin-react-refresh-0.4.26.tgz 1366ms (cache miss)
+389 http fetch GET 200 https://cdn.npmmirror.com/packages/cross-spawn/7.0.6/cross-spawn-7.0.6.tgz 1363ms (cache miss)
+390 http fetch GET 200 https://cdn.npmmirror.com/packages/color-convert/2.0.1/color-convert-2.0.1.tgz 1364ms (cache miss)
+391 http fetch GET 200 https://cdn.npmmirror.com/packages/csstype/3.2.3/csstype-3.2.3.tgz 1370ms (cache miss)
+392 http fetch GET 200 https://cdn.npmmirror.com/packages/braces/3.0.3/braces-3.0.3.tgz 1367ms (cache miss)
+393 http fetch GET 200 https://cdn.npmmirror.com/packages/ansi-styles/4.3.0/ansi-styles-4.3.0.tgz 1401ms (cache miss)
+394 http fetch GET 200 https://cdn.npmmirror.com/packages/baseline-browser-mapping/2.10.24/baseline-browser-mapping-2.10.24.tgz 1406ms (cache miss)
+395 http fetch GET 200 https://cdn.npmmirror.com/packages/brace-expansion/2.1.0/brace-expansion-2.1.0.tgz 1434ms (cache miss)
+396 http fetch GET 200 https://cdn.npmmirror.com/packages/ansi-regex/5.0.1/ansi-regex-5.0.1.tgz 1437ms (cache miss)
+397 http fetch GET 200 https://cdn.npmmirror.com/packages/%40vitejs/plugin-react/4.7.0/plugin-react-4.7.0.tgz 1440ms (cache miss)
+398 http fetch GET 200 https://cdn.npmmirror.com/packages/esquery/1.7.0/esquery-1.7.0.tgz 1458ms (cache miss)
+399 http fetch GET 200 https://cdn.npmmirror.com/packages/acorn-jsx/5.3.2/acorn-jsx-5.3.2.tgz 1446ms (cache miss)
+400 http fetch GET 200 https://cdn.npmmirror.com/packages/echarts-for-react/3.0.6/echarts-for-react-3.0.6.tgz 1465ms (cache miss)
+401 http fetch GET 200 https://cdn.npmmirror.com/packages/%40ungap/structured-clone/1.3.0/structured-clone-1.3.0.tgz 1466ms (cache miss)
+402 http fetch GET 200 https://cdn.npmmirror.com/packages/browserslist/4.28.2/browserslist-4.28.2.tgz 1473ms (cache miss)
+403 http fetch GET 200 https://cdn.npmmirror.com/packages/array-union/2.1.0/array-union-2.1.0.tgz 1503ms (cache miss)
+404 http fetch GET 200 https://cdn.npmmirror.com/packages/balanced-match/1.0.2/balanced-match-1.0.2.tgz 1502ms (cache miss)
+405 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/react-dom/18.3.7/react-dom-18.3.7.tgz 1509ms (cache miss)
+406 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/visitor-keys/6.21.0/visitor-keys-6.21.0.tgz 1534ms (cache miss)
+407 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/types/6.21.0/types-6.21.0.tgz 1536ms (cache miss)
+408 http fetch GET 200 https://cdn.npmmirror.com/packages/acorn/8.16.0/acorn-8.16.0.tgz 1549ms (cache miss)
+409 http fetch GET 200 https://cdn.npmmirror.com/packages/argparse/2.0.1/argparse-2.0.1.tgz 1553ms (cache miss)
+410 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/babel__traverse/7.28.0/babel__traverse-7.28.0.tgz 1558ms (cache miss)
+411 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/json-schema/7.0.15/json-schema-7.0.15.tgz 1561ms (cache miss)
+412 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/babel__generator/7.27.0/babel__generator-7.27.0.tgz 1573ms (cache miss)
+413 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/prop-types/15.7.15/prop-types-15.7.15.tgz 1574ms (cache miss)
+414 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/parser/6.21.0/parser-6.21.0.tgz 1597ms (cache miss)
+415 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/react/18.3.28/react-18.3.28.tgz 1597ms (cache miss)
+416 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/babel__core/7.20.5/babel__core-7.20.5.tgz 1622ms (cache miss)
+417 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/resolve-uri/3.1.2/resolve-uri-3.1.2.tgz 1620ms (cache miss)
+418 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rolldown/pluginutils/1.0.0-beta.27/pluginutils-1.0.0-beta.27.tgz 1639ms (cache miss)
+419 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/babel__template/7.4.4/babel__template-7.4.4.tgz 1655ms (cache miss)
+420 http fetch GET 200 https://cdn.npmmirror.com/packages/%40nodelib/fs.stat/2.0.5/fs.stat-2.0.5.tgz 1655ms (cache miss)
+421 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/semver/7.7.1/semver-7.7.1.tgz 1684ms (cache miss)
+422 http fetch GET 200 https://cdn.npmmirror.com/packages/ajv/6.15.0/ajv-6.15.0.tgz 1695ms (cache miss)
+423 http fetch GET 200 https://cdn.npmmirror.com/packages/%40nodelib/fs.walk/1.2.8/fs.walk-1.2.8.tgz 1688ms (cache miss)
+424 http fetch GET 200 https://cdn.npmmirror.com/packages/%40nodelib/fs.scandir/2.1.5/fs.scandir-2.1.5.tgz 1689ms (cache miss)
+425 http fetch GET 200 https://cdn.npmmirror.com/packages/%40humanwhocodes/module-importer/1.0.1/module-importer-1.0.1.tgz 1694ms (cache miss)
+426 http fetch GET 200 https://cdn.npmmirror.com/packages/%40humanwhocodes/config-array/0.13.0/config-array-0.13.0.tgz 1701ms (cache miss)
+427 warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+428 http fetch GET 200 https://cdn.npmmirror.com/packages/%40eslint/js/8.57.1/js-8.57.1.tgz 1708ms (cache miss)
+429 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/sourcemap-codec/1.5.5/sourcemap-codec-1.5.5.tgz 1712ms (cache miss)
+430 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/remapping/2.3.5/remapping-2.3.5.tgz 1728ms (cache miss)
+431 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/plugin-transform-react-jsx-source/7.27.1/plugin-transform-react-jsx-source-7.27.1.tgz 1732ms (cache miss)
+432 http fetch GET 200 https://cdn.npmmirror.com/packages/%40eslint-community/eslint-utils/4.9.1/eslint-utils-4.9.1.tgz 1736ms (cache miss)
+433 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/plugin-transform-react-jsx-self/7.27.1/plugin-transform-react-jsx-self-7.27.1.tgz 1737ms (cache miss)
+434 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/gen-mapping/0.3.13/gen-mapping-0.3.13.tgz 1745ms (cache miss)
+435 http fetch GET 200 https://cdn.npmmirror.com/packages/%40humanwhocodes/object-schema/2.0.3/object-schema-2.0.3.tgz 1752ms (cache miss)
+436 warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+437 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/type-utils/6.21.0/type-utils-6.21.0.tgz 1793ms (cache miss)
+438 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/template/7.28.6/template-7.28.6.tgz 1781ms (cache miss)
+439 http fetch GET 200 https://cdn.npmmirror.com/packages/%40eslint-community/regexpp/4.12.2/regexpp-4.12.2.tgz 1783ms (cache miss)
+440 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-string-parser/7.27.1/helper-string-parser-7.27.1.tgz 1785ms (cache miss)
+441 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-validator-option/7.27.1/helper-validator-option-7.27.1.tgz 1796ms (cache miss)
+442 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-validator-identifier/7.28.5/helper-validator-identifier-7.28.5.tgz 1798ms (cache miss)
+443 http fetch GET 200 https://cdn.npmmirror.com/packages/%40remix-run/router/1.23.2/router-1.23.2.tgz 1824ms (cache miss)
+444 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/compat-data/7.29.0/compat-data-7.29.0.tgz 1823ms (cache miss)
+445 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-plugin-utils/7.28.6/helper-plugin-utils-7.28.6.tgz 1824ms (cache miss)
+446 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/code-frame/7.29.0/code-frame-7.29.0.tgz 1823ms (cache miss)
+447 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-globals/7.28.0/helper-globals-7.28.0.tgz 1830ms (cache miss)
+448 http fetch GET 200 https://cdn.npmmirror.com/packages/%40jridgewell/trace-mapping/0.3.31/trace-mapping-0.3.31.tgz 1843ms (cache miss)
+449 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-module-transforms/7.28.6/helper-module-transforms-7.28.6.tgz 1836ms (cache miss)
+450 http fetch GET 200 https://cdn.npmmirror.com/packages/glob-parent/5.1.2/glob-parent-5.1.2.tgz 1842ms (cache miss)
+451 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-module-imports/7.28.6/helper-module-imports-7.28.6.tgz 1847ms (cache miss)
+452 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helper-compilation-targets/7.28.6/helper-compilation-targets-7.28.6.tgz 1850ms (cache miss)
+453 http fetch GET 200 https://cdn.npmmirror.com/packages/brace-expansion/1.1.14/brace-expansion-1.1.14.tgz 1852ms (cache miss)
+454 http fetch GET 200 https://cdn.npmmirror.com/packages/minimatch/3.1.5/minimatch-3.1.5.tgz 1854ms (cache miss)
+455 http fetch GET 200 https://cdn.npmmirror.com/packages/brace-expansion/1.1.14/brace-expansion-1.1.14.tgz 1868ms (cache hit)
+456 http fetch GET 200 https://cdn.npmmirror.com/packages/minimatch/3.1.5/minimatch-3.1.5.tgz 1884ms (cache hit)
+457 http fetch GET 200 https://cdn.npmmirror.com/packages/%40eslint/eslintrc/2.1.4/eslintrc-2.1.4.tgz 1897ms (cache miss)
+458 http fetch GET 200 https://cdn.npmmirror.com/packages/brace-expansion/1.1.14/brace-expansion-1.1.14.tgz 1897ms (cache hit)
+459 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/parser/7.29.2/parser-7.29.2.tgz 1906ms (cache miss)
+460 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/6.3.1/semver-6.3.1.tgz 1898ms (cache miss)
+461 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/utils/6.21.0/utils-6.21.0.tgz 1923ms (cache miss)
+462 http fetch GET 200 https://cdn.npmmirror.com/packages/minimatch/3.1.5/minimatch-3.1.5.tgz 1914ms (cache hit)
+463 http fetch GET 200 https://cdn.npmmirror.com/packages/brace-expansion/1.1.14/brace-expansion-1.1.14.tgz 1921ms (cache hit)
+464 http fetch GET 200 https://cdn.npmmirror.com/packages/typescript/5.9.3/typescript-5.9.3.tgz 2008ms (cache miss)
+465 http fetch GET 200 https://cdn.npmmirror.com/packages/semver/6.3.1/semver-6.3.1.tgz 1935ms (cache hit)
+466 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/generator/7.29.1/generator-7.29.1.tgz 1944ms (cache miss)
+467 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/traverse/7.29.0/traverse-7.29.0.tgz 1970ms (cache miss)
+468 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/typescript-estree/6.21.0/typescript-estree-6.21.0.tgz 1994ms (cache miss)
+469 http fetch GET 200 https://cdn.npmmirror.com/packages/minimatch/3.1.5/minimatch-3.1.5.tgz 1983ms (cache hit)
+470 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/core/7.29.0/core-7.29.0.tgz 2065ms (cache miss)
+471 http fetch GET 200 https://cdn.npmmirror.com/packages/%40esbuild/win32-x64/0.18.20/win32-x64-0.18.20.tgz 2136ms (cache miss)
+472 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/types/7.29.0/types-7.29.0.tgz 2145ms (cache miss)
+473 http fetch GET 200 https://cdn.npmmirror.com/packages/eslint/8.57.1/eslint-8.57.1.tgz 2204ms (cache miss)
+474 warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+475 http fetch GET 200 https://cdn.npmmirror.com/packages/%40babel/helpers/7.29.2/helpers-7.29.2.tgz 2193ms (cache miss)
+476 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/scope-manager/6.21.0/scope-manager-6.21.0.tgz 2403ms (cache miss)
+477 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript-eslint/eslint-plugin/6.21.0/eslint-plugin-6.21.0.tgz 2406ms (cache miss)
+478 http fetch GET 200 https://cdn.npmmirror.com/packages/caniuse-lite/1.0.30001791/caniuse-lite-1.0.30001791.tgz 2534ms (cache miss)
+479 http fetch GET 200 https://cdn.npmmirror.com/packages/echarts/6.0.0/echarts-6.0.0.tgz 3186ms (cache miss)
+480 info run esbuild@0.18.20 postinstall node_modules/esbuild node install.js
+481 info run esbuild@0.18.20 postinstall { code: 0, signal: null }
+482 silly ADD node_modules/zrender
+483 silly ADD node_modules/yocto-queue
+484 silly ADD node_modules/yallist
+485 silly ADD node_modules/wrappy
+486 silly ADD node_modules/word-wrap
+487 silly ADD node_modules/which
+488 silly ADD node_modules/vite
+489 silly ADD node_modules/uri-js
+490 silly ADD node_modules/update-browserslist-db
+491 silly ADD node_modules/typescript
+492 silly ADD node_modules/type-fest
+493 silly ADD node_modules/type-check
+494 silly ADD node_modules/tslib
+495 silly ADD node_modules/ts-api-utils
+496 silly ADD node_modules/to-regex-range
+497 silly ADD node_modules/text-table
+498 silly ADD node_modules/supports-color
+499 silly ADD node_modules/strip-json-comments
+500 silly ADD node_modules/strip-ansi
+501 silly ADD node_modules/source-map-js
+502 silly ADD node_modules/slash
+503 silly ADD node_modules/size-sensor
+504 silly ADD node_modules/shebang-regex
+505 silly ADD node_modules/shebang-command
+506 silly ADD node_modules/semver
+507 silly ADD node_modules/scheduler
+508 silly ADD node_modules/run-parallel
+509 silly ADD node_modules/rollup
+510 silly ADD node_modules/rimraf
+511 silly ADD node_modules/reusify
+512 silly ADD node_modules/resolve-from
+513 silly ADD node_modules/react-router-dom
+514 silly ADD node_modules/react-router
+515 silly ADD node_modules/react-refresh
+516 silly ADD node_modules/react-dom
+517 silly ADD node_modules/react
+518 silly ADD node_modules/queue-microtask
+519 silly ADD node_modules/punycode
+520 silly ADD node_modules/prelude-ls
+521 silly ADD node_modules/postcss
+522 silly ADD node_modules/picomatch
+523 silly ADD node_modules/picocolors
+524 silly ADD node_modules/path-type
+525 silly ADD node_modules/path-key
+526 silly ADD node_modules/path-is-absolute
+527 silly ADD node_modules/path-exists
+528 silly ADD node_modules/parent-module
+529 silly ADD node_modules/p-locate
+530 silly ADD node_modules/p-limit
+531 silly ADD node_modules/optionator
+532 silly ADD node_modules/once
+533 silly ADD node_modules/node-releases
+534 silly ADD node_modules/natural-compare
+535 silly ADD node_modules/nanoid
+536 silly ADD node_modules/ms
+537 silly ADD node_modules/minimatch
+538 silly ADD node_modules/micromatch
+539 silly ADD node_modules/merge2
+540 silly ADD node_modules/lru-cache
+541 silly ADD node_modules/loose-envify
+542 silly ADD node_modules/lodash.merge
+543 silly ADD node_modules/locate-path
+544 silly ADD node_modules/levn
+545 silly ADD node_modules/keyv
+546 silly ADD node_modules/json5
+547 silly ADD node_modules/json-stable-stringify-without-jsonify
+548 silly ADD node_modules/json-schema-traverse
+549 silly ADD node_modules/json-buffer
+550 silly ADD node_modules/jsesc
+551 silly ADD node_modules/js-yaml
+552 silly ADD node_modules/js-tokens
+553 silly ADD node_modules/isexe
+554 silly ADD node_modules/is-path-inside
+555 silly ADD node_modules/is-number
+556 silly ADD node_modules/is-glob
+557 silly ADD node_modules/is-extglob
+558 silly ADD node_modules/inherits
+559 silly ADD node_modules/inflight
+560 silly ADD node_modules/imurmurhash
+561 silly ADD node_modules/import-fresh
+562 silly ADD node_modules/ignore
+563 silly ADD node_modules/has-flag
+564 silly ADD node_modules/graphemer
+565 silly ADD node_modules/globby
+566 silly ADD node_modules/globals
+567 silly ADD node_modules/glob-parent
+568 silly ADD node_modules/glob
+569 silly ADD node_modules/glob/node_modules/minimatch
+570 silly ADD node_modules/glob/node_modules/brace-expansion
+571 silly ADD node_modules/gensync
+572 silly ADD
+573 silly ADD node_modules/fs.realpath
+574 silly ADD node_modules/flatted
+575 silly ADD node_modules/flat-cache
+576 silly ADD node_modules/find-up
+577 silly ADD node_modules/fill-range
+578 silly ADD node_modules/file-entry-cache
+579 silly ADD node_modules/fastq
+580 silly ADD node_modules/fast-levenshtein
+581 silly ADD node_modules/fast-json-stable-stringify
+582 silly ADD node_modules/fast-glob
+583 silly ADD node_modules/fast-glob/node_modules/glob-parent
+584 silly ADD node_modules/fast-deep-equal
+585 silly ADD node_modules/esutils
+586 silly ADD node_modules/estraverse
+587 silly ADD node_modules/esrecurse
+588 silly ADD node_modules/esquery
+589 silly ADD node_modules/espree
+590 silly ADD node_modules/eslint-visitor-keys
+591 silly ADD node_modules/eslint-scope
+592 silly ADD node_modules/eslint-plugin-react-refresh
+593 silly ADD node_modules/eslint-plugin-react-hooks
+594 silly ADD node_modules/eslint
+595 silly ADD node_modules/eslint/node_modules/minimatch
+596 silly ADD node_modules/eslint/node_modules/brace-expansion
+597 silly ADD node_modules/escape-string-regexp
+598 silly ADD node_modules/escalade
+599 silly ADD node_modules/esbuild
+600 silly ADD node_modules/electron-to-chromium
+601 silly ADD node_modules/echarts-for-react
+602 silly ADD node_modules/echarts
+603 silly ADD node_modules/doctrine
+604 silly ADD node_modules/dir-glob
+605 silly ADD node_modules/deep-is
+606 silly ADD node_modules/debug
+607 silly ADD node_modules/csstype
+608 silly ADD node_modules/cross-spawn
+609 silly ADD node_modules/convert-source-map
+610 silly ADD node_modules/concat-map
+611 silly ADD node_modules/color-name
+612 silly ADD node_modules/color-convert
+613 silly ADD node_modules/chalk
+614 silly ADD node_modules/caniuse-lite
+615 silly ADD node_modules/callsites
+616 silly ADD node_modules/browserslist
+617 silly ADD node_modules/braces
+618 silly ADD node_modules/brace-expansion
+619 silly ADD node_modules/baseline-browser-mapping
+620 silly ADD node_modules/balanced-match
+621 silly ADD node_modules/array-union
+622 silly ADD node_modules/argparse
+623 silly ADD node_modules/ansi-styles
+624 silly ADD node_modules/ansi-regex
+625 silly ADD node_modules/ajv
+626 silly ADD node_modules/acorn-jsx
+627 silly ADD node_modules/acorn
+628 silly ADD node_modules/@vitejs/plugin-react
+629 silly ADD node_modules/@ungap/structured-clone
+630 silly ADD node_modules/@typescript-eslint/visitor-keys
+631 silly ADD node_modules/@typescript-eslint/utils
+632 silly ADD node_modules/@typescript-eslint/typescript-estree
+633 silly ADD node_modules/@typescript-eslint/types
+634 silly ADD node_modules/@typescript-eslint/type-utils
+635 silly ADD node_modules/@typescript-eslint/scope-manager
+636 silly ADD node_modules/@typescript-eslint/parser
+637 silly ADD node_modules/@typescript-eslint/eslint-plugin
+638 silly ADD node_modules/@types/semver
+639 silly ADD node_modules/@types/react-dom
+640 silly ADD node_modules/@types/react
+641 silly ADD node_modules/@types/prop-types
+642 silly ADD node_modules/@types/json-schema
+643 silly ADD node_modules/@types/babel__traverse
+644 silly ADD node_modules/@types/babel__template
+645 silly ADD node_modules/@types/babel__generator
+646 silly ADD node_modules/@types/babel__core
+647 silly ADD node_modules/@rolldown/pluginutils
+648 silly ADD node_modules/@remix-run/router
+649 silly ADD node_modules/@nodelib/fs.walk
+650 silly ADD node_modules/@nodelib/fs.stat
+651 silly ADD node_modules/@nodelib/fs.scandir
+652 silly ADD node_modules/@jridgewell/trace-mapping
+653 silly ADD node_modules/@jridgewell/sourcemap-codec
+654 silly ADD node_modules/@jridgewell/resolve-uri
+655 silly ADD node_modules/@jridgewell/remapping
+656 silly ADD node_modules/@jridgewell/gen-mapping
+657 silly ADD node_modules/@humanwhocodes/object-schema
+658 silly ADD node_modules/@humanwhocodes/module-importer
+659 silly ADD node_modules/@humanwhocodes/config-array
+660 silly ADD node_modules/@humanwhocodes/config-array/node_modules/minimatch
+661 silly ADD node_modules/@humanwhocodes/config-array/node_modules/brace-expansion
+662 silly ADD node_modules/@eslint/js
+663 silly ADD node_modules/@eslint/eslintrc
+664 silly ADD node_modules/@eslint/eslintrc/node_modules/minimatch
+665 silly ADD node_modules/@eslint/eslintrc/node_modules/brace-expansion
+666 silly ADD node_modules/@eslint-community/regexpp
+667 silly ADD node_modules/@eslint-community/eslint-utils
+668 silly ADD node_modules/@esbuild/win32-x64
+669 silly ADD
+670 silly ADD
+671 silly ADD
+672 silly ADD
+673 silly ADD
+674 silly ADD
+675 silly ADD
+676 silly ADD
+677 silly ADD
+678 silly ADD
+679 silly ADD
+680 silly ADD
+681 silly ADD
+682 silly ADD
+683 silly ADD
+684 silly ADD
+685 silly ADD
+686 silly ADD
+687 silly ADD
+688 silly ADD
+689 silly ADD
+690 silly ADD node_modules/@babel/types
+691 silly ADD node_modules/@babel/traverse
+692 silly ADD node_modules/@babel/template
+693 silly ADD node_modules/@babel/plugin-transform-react-jsx-source
+694 silly ADD node_modules/@babel/plugin-transform-react-jsx-self
+695 silly ADD node_modules/@babel/parser
+696 silly ADD node_modules/@babel/helpers
+697 silly ADD node_modules/@babel/helper-validator-option
+698 silly ADD node_modules/@babel/helper-validator-identifier
+699 silly ADD node_modules/@babel/helper-string-parser
+700 silly ADD node_modules/@babel/helper-plugin-utils
+701 silly ADD node_modules/@babel/helper-module-transforms
+702 silly ADD node_modules/@babel/helper-module-imports
+703 silly ADD node_modules/@babel/helper-globals
+704 silly ADD node_modules/@babel/helper-compilation-targets
+705 silly ADD node_modules/@babel/helper-compilation-targets/node_modules/semver
+706 silly ADD node_modules/@babel/generator
+707 silly ADD node_modules/@babel/core
+708 silly ADD node_modules/@babel/core/node_modules/semver
+709 silly ADD node_modules/@babel/compat-data
+710 silly ADD node_modules/@babel/code-frame
+711 verbose cwd D:\exe\frontend
+712 verbose os Windows_NT 10.0.19045
+713 verbose node v20.18.0
+714 verbose npm  v10.8.2
+715 verbose exit 0
+716 info ok

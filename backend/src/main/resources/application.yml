@@ -1,0 +1,41 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  # 启用 ant_path_matcher 以兼容 SPA 前端路由转发
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  # 默认使用嵌入式 H2 文件数据库，无需用户安装 MySQL
+  datasource:
+    url: jdbc:h2:file:./data/college_eval;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  # JPA 配置：仅验证表结构不自动建表；H2 保留字自动加引号
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        globally_quoted_identifiers: true
+  # 启动时强制执行 schema.sql 和 data.sql 初始化
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:data.sql
+      encoding: utf-8
+
+# 跨域白名单已通过 CorsConfig.java 中的 allowedOriginPatterns("*") 统一放行
+app:
+  cors:
+    allowed-origins: "http://localhost:5173,http://localhost:5174"
+

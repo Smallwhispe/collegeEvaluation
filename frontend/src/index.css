@@ -1,0 +1,24 @@
+/* 全局基础样式：字体、颜色、盒模型重置 */
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0f172a;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 统一盒模型为 border-box */
+* {
+  box-sizing: border-box;
+}
+
+/* 去除 body 默认外边距 */
+body {
+  margin: 0;
+}
